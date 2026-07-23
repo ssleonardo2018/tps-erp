@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechPrime Soluções — Configurações</title>
+<link rel="icon" href="data:image/png;base64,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XUWngbdpOn6hqXiHTNMGoxmW2jmWVmKbiu4lFIHIPeua1u5gvNVubqBrlo5XLhrlg0hJ6liOCc12Phvxxa6XpNnaC78SWxtwd6Wt4vkuc5yFYHbnuBV4h1lCPs9+v3f10NMTKuqcXS367dv8/I4vVLQ2N/cWfnwXHkyFPNhfcj4PVT3FMhsryePzIbSeRM43JGSP0q74p1SPWfEN9qkdstslzKZBEvRc/SpNL8U+ItKsxZ6Zrd9aW4YsI4Ziq5PU4FbXqezTS18ze9R000ve8/8AgFD+zdR/58Lr/vy3+FIdPvx1srkfWJv8K2f+E58Y/wDQzar/AOBLf41G/jPxY/3vEeqn/t5b/GpTr9Uvvf8AkSnX6pfe/wDIxzaXQ620w+qGmmGYdYpB9VNareKfEj/e13UW+tw3+NVpdb1eX/Wandv9ZWNWvadbFp1OqX9fIolWHVT+VNqeS7uZP9ZPI/1Y1BWiNFfqFFFFAwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKUGkooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//Z">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:      '#080b12',
+          panel:    '#101826',
+          panel2:   '#161f2e',
+          line:     '#22303f',
+          brand:    '#22e07a',
+          brandDim: '#16a862',
+          brandGlow:'#5dffb0',
+          silver:   '#c7d0da',
+          silver2:  '#8b96a5',
+          txt:      '#e7ecf1',
+          cyan:     '#3bd6e0',
+          amber:    '#f2b84b',
+          violet:   '#b18cf5',
+          danger:   '#ff5c6c'
+        },
+        fontFamily: {
+          display: ['Rajdhani', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          mono: ['JetBrains Mono', 'monospace']
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  :root{ --grid-line: rgba(34,224,122,0.06); }
+  html,body{ background:#080b12; }
+  body{
+    font-family:'Inter',sans-serif;
+    color:#e7ecf1;
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 34px 34px;
+    background-attachment: fixed;
+  }
+  .font-display{ font-family:'Rajdhani',sans-serif; letter-spacing:.02em; }
+  .font-mono{ font-family:'JetBrains Mono',monospace; }
+
+  ::-webkit-scrollbar{ width:10px; height:10px; }
+  ::-webkit-scrollbar-track{ background:#0b0f17; }
+  ::-webkit-scrollbar-thumb{ background:#233043; border-radius:8px; }
+  ::-webkit-scrollbar-thumb:hover{ background:#2c3c53; }
+
+  .brk{ position:relative; }
+  .brk::before, .brk::after{
+    content:''; position:absolute; width:14px; height:14px;
+    border-color: rgba(34,224,122,.55); pointer-events:none;
+  }
+  .brk::before{ top:-1px; left:-1px; border-top:2px solid; border-left:2px solid; }
+  .brk::after{ bottom:-1px; right:-1px; border-bottom:2px solid; border-right:2px solid; }
+
+  .trace-divider{
+    height:10px;
+    background-image: linear-gradient(90deg, transparent 0 6px, rgba(34,224,122,.5) 6px 7px, transparent 7px 40px, rgba(34,224,122,.5) 40px 41px, transparent 41px 100px, rgba(34,224,122,.5) 100px 101px, transparent 101px 160px);
+    background-repeat: repeat-x;
+    background-size: 160px 100%;
+    opacity:.55;
+  }
+
+  .glow-text{ text-shadow: 0 0 18px rgba(34,224,122,.35); }
+  .btn{ font-family:'Rajdhani',sans-serif; letter-spacing:.03em; font-weight:600; transition:.15s ease; }
+  .btn:active{ transform: translateY(1px); }
+
+  input, select, textarea{ background:#0c121c; border:1px solid #22303f; color:#e7ecf1; }
+  input::placeholder, textarea::placeholder{ color:#5b6675; }
+  input:focus, select:focus, textarea:focus{
+    outline:none; border-color:#22e07a; box-shadow:0 0 0 3px rgba(34,224,122,.15);
+  }
+
+  [data-tab]{ display:none; }
+  [data-tab].active{ display:block; }
+
+  .toast{ transform: translateY(20px); opacity:0; transition:.25s ease; }
+  .toast.show{ transform:translateY(0); opacity:1; }
+  .modal-backdrop{ background:rgba(4,6,10,.75); backdrop-filter: blur(2px); }
+  [data-modal]{ display:none; }
+  [data-modal].active{ display:flex; }
+
+  pre.codeblock{
+    background:#0a0e16; border:1px solid #22303f; border-radius:10px;
+    padding:14px 16px; overflow-x:auto; font-size:11.5px; line-height:1.6;
+    color:#a9d8bb;
+  }
+  pre.codeblock .kw{ color:#3bd6e0; }
+</style>
+</head>
+<body class="min-h-screen">
+
+<div id="app" class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-line bg-[#0a0f18]/95 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="data:image/jpeg;base64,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XUWngbdpOn6hqXiHTNMGoxmW2jmWVmKbiu4lFIHIPeua1u5gvNVubqBrlo5XLhrlg0hJ6liOCc12Phvxxa6XpNnaC78SWxtwd6Wt4vkuc5yFYHbnuBV4h1lCPs9+v3f10NMTKuqcXS367dv8/I4vVLQ2N/cWfnwXHkyFPNhfcj4PVT3FMhsryePzIbSeRM43JGSP0q74p1SPWfEN9qkdstslzKZBEvRc/SpNL8U+ItKsxZ6Zrd9aW4YsI4Ziq5PU4FbXqezTS18ze9R000ve8/8AgFD+zdR/58Lr/vy3+FIdPvx1srkfWJv8K2f+E58Y/wDQzar/AOBLf41G/jPxY/3vEeqn/t5b/GpTr9Uvvf8AkSnX6pfe/wDIxzaXQ620w+qGmmGYdYpB9VNareKfEj/e13UW+tw3+NVpdb1eX/Wandv9ZWNWvadbFp1OqX9fIolWHVT+VNqeS7uZP9ZPI/1Y1BWiNFfqFFFFAwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKUGkooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//Z" alt="TechPrime Soluções" class="h-11 w-11 rounded-md object-cover ring-1 ring-brand/40">
+        <div class="leading-tight">
+          <h1 class="font-display text-xl sm:text-2xl font-bold text-silver glow-text">TECHPRIME <span class="text-brand">SOLUÇÕES</span></h1>
+          <p class="text-[11px] sm:text-xs text-silver2 font-mono">Configurações &middot; Empresa, Backup & Banco de Dados</p>
+        </div>
+      </div>
+      <a href="menu-principal.html" class="btn p-2 rounded-lg border border-line hover:border-brand/60 text-silver2 hover:text-brand flex items-center gap-1.5 text-xs sm:text-sm px-3" title="Voltar ao menu principal">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h4a1 1 0 001-1v-4h2v4a1 1 0 001 1h4a1 1 0 001-1V10"/></svg>
+        <span class="hidden sm:inline">Menu principal</span>
+      </a>
+    </div>
+    <div class="trace-divider"></div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 space-y-5">
+
+    <div class="flex flex-wrap gap-2" id="main-tabs">
+      <button data-tabbtn="empresa" onclick="Tabs.go('empresa')" class="btn text-sm px-4 py-2 rounded-lg border border-line">🏢 Empresa</button>
+      <button data-tabbtn="backup" onclick="Tabs.go('backup')" class="btn text-sm px-4 py-2 rounded-lg border border-line">💾 Backup & Restauração</button>
+      <button data-tabbtn="banco" onclick="Tabs.go('banco')" class="btn text-sm px-4 py-2 rounded-lg border border-line">☁️ Banco de Dados</button>
+      <button data-tabbtn="sistema" onclick="Tabs.go('sistema')" class="btn text-sm px-4 py-2 rounded-lg border border-line">⚙️ Sistema</button>
+    </div>
+
+    <!-- ======================= EMPRESA ======================= -->
+    <section data-tab="empresa" class="space-y-4">
+      <div>
+        <h2 class="font-display text-2xl font-bold text-txt">Dados da empresa</h2>
+        <p class="text-sm text-silver2">Usados nos cabeçalhos de impressão (listas, orçamentos, OS) e em toda a identificação do sistema</p>
+      </div>
+      <div class="brk border border-line bg-panel/70 rounded-xl p-4 sm:p-6">
+        <form id="empresa-form" onsubmit="return false;" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="sm:col-span-2">
+            <label class="block text-xs text-silver2 mb-1">Nome fantasia</label>
+            <input id="emp-nome" type="text" placeholder="TechPrime Soluções" class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">Razão social</label>
+            <input id="emp-razao" type="text" class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">CNPJ / CPF</label>
+            <input id="emp-doc" type="text" placeholder="00.000.000/0000-00" class="w-full px-3 py-2 rounded-lg text-sm font-mono">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">Telefone</label>
+            <input id="emp-tel" type="text" class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">E-mail</label>
+            <input id="emp-email" type="email" class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs text-silver2 mb-1">Endereço</label>
+            <input id="emp-endereco" type="text" placeholder="Gravatá, Saquarema - RJ" class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs text-silver2 mb-1">Site</label>
+            <input id="emp-site" type="text" placeholder="https://..." class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+
+          <div class="sm:col-span-2 border-t border-line pt-3 mt-1">
+            <p class="text-xs text-cyan font-display tracking-wide mb-3">REDES SOCIAIS</p>
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">Instagram</label>
+            <input id="emp-instagram" type="text" placeholder="@techprimesolucoes" class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">Facebook</label>
+            <input id="emp-facebook" type="text" placeholder="facebook.com/..." class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">WhatsApp Business</label>
+            <input id="emp-whatsapp" type="text" placeholder="22999998888" class="w-full px-3 py-2 rounded-lg text-sm font-mono">
+          </div>
+          <div>
+            <label class="block text-xs text-silver2 mb-1">LinkedIn</label>
+            <input id="emp-linkedin" type="text" placeholder="linkedin.com/company/..." class="w-full px-3 py-2 rounded-lg text-sm">
+          </div>
+
+          <div class="sm:col-span-2 pt-2">
+            <button type="button" onclick="Empresa.save()" class="btn px-5 py-2.5 rounded-lg bg-brand hover:bg-brandGlow text-ink text-sm font-bold">Salvar dados da empresa</button>
+          </div>
+        </form>
+      </div>
+      <p class="text-xs text-silver2">💡 Esses mesmos dados também aparecem na aba "Cadastros Gerais → Dados da Empresa" do módulo Cadastro — os dois lugares compartilham a mesma informação.</p>
+    </section>
+
+    <!-- ======================= BACKUP ======================= -->
+    <section data-tab="backup" class="space-y-4">
+      <div>
+        <h2 class="font-display text-2xl font-bold text-txt">Backup e restauração</h2>
+        <p class="text-sm text-silver2">Todos os dados do sistema ficam salvos neste navegador. Faça backups regulares para não perder informações.</p>
+      </div>
+
+      <div class="brk border border-line bg-panel/70 rounded-xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="Backup.exportAll()" class="btn px-4 py-2.5 rounded-lg bg-brand hover:bg-brandGlow text-ink text-sm font-bold flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            Baixar backup completo (.json)
+          </button>
+          <button onclick="document.getElementById('file-restore').click()" class="btn px-4 py-2.5 rounded-lg border border-cyan/50 text-cyan hover:bg-cyan/10 text-sm font-bold flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21V9m0 0l-4 4m4-4l4 4M4 7V5a2 2 0 012-2h12a2 2 0 012 2v2"/></svg>
+            Restaurar backup (.json)
+          </button>
+        </div>
+        <p class="text-xs text-silver2">O backup completo inclui: dados da empresa, lista de materiais, orçamentos, clientes, equipe técnica, cadastros gerais, anotações, projetos, chamados e fornecedores — tudo em um único arquivo.</p>
+      </div>
+
+      <div class="brk border border-line bg-panel/70 rounded-xl overflow-hidden">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-panel2 text-left text-silver2 text-xs font-display tracking-wide">
+              <th class="px-4 py-3">Módulo</th>
+              <th class="px-4 py-3 w-32 text-right">Registros</th>
+              <th class="px-4 py-3 w-32 text-right">Tamanho aprox.</th>
+            </tr>
+          </thead>
+          <tbody id="backup-summary-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ======================= BANCO DE DADOS ======================= -->
+    <section data-tab="banco" class="space-y-4">
+      <div>
+        <h2 class="font-display text-2xl font-bold text-txt">Conexão com banco de dados</h2>
+        <p class="text-sm text-silver2">Sincronize todos os dados do sistema com um banco PostgreSQL (Supabase, RedeServer ou qualquer host compatível com PostgREST)</p>
+      </div>
+
+      <div class="brk border border-line bg-panel/70 rounded-xl p-4 sm:p-6 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="sm:col-span-2">
+            <label class="block text-xs text-silver2 mb-1">URL do projeto (REST endpoint)</label>
+            <input id="db-url" type="text" placeholder="https://SEU-PROJETO.supabase.co" class="w-full px-3 py-2 rounded-lg text-sm font-mono">
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs text-silver2 mb-1">Chave de API (anon/public key)</label>
+            <input id="db-key" type="password" placeholder="ey..." class="w-full px-3 py-2 rounded-lg text-sm font-mono">
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="Cloud.saveConfig()" class="btn px-4 py-2 rounded-lg bg-brand hover:bg-brandGlow text-ink text-sm font-bold">Salvar configuração</button>
+          <button onclick="Cloud.testConnection()" class="btn px-4 py-2 rounded-lg border border-line hover:border-cyan/60 text-cyan text-sm">Testar conexão</button>
+          <button onclick="Cloud.pushAll()" class="btn px-4 py-2 rounded-lg border border-line hover:border-brand/60 text-brand text-sm">Enviar tudo para a nuvem</button>
+          <button onclick="Cloud.pullAll()" class="btn px-4 py-2 rounded-lg border border-line hover:border-amber/60 text-amber text-sm">Baixar tudo da nuvem</button>
+          <button onclick="Cloud.disconnect()" class="btn px-4 py-2 rounded-lg border border-line hover:border-danger/60 text-danger text-sm">Desconectar</button>
+        </div>
+        <p class="text-xs text-silver2">"Enviar tudo" sobrescreve os dados na nuvem com o que está neste navegador. "Baixar tudo" faz o inverso — sobrescreve este navegador com o que está na nuvem. Use com atenção.</p>
+      </div>
+
+      <div class="brk border border-line bg-panel/70 rounded-xl p-4 sm:p-6 space-y-3">
+        <p class="font-display text-sm font-bold text-txt">Script de criação do banco de dados</p>
+        <p class="text-xs text-silver2">Este sistema cria <span class="text-silver">uma tabela para cada módulo</span> (todas com prefixo <span class="font-mono text-silver">techprime_</span>), o que deixa os dados organizados e fáceis de inspecionar. Rode o script abaixo uma vez no <span class="text-silver">SQL Editor</span> do Supabase (ou do seu servidor PostgreSQL na RedeServer) antes de conectar. Ele já vem <span class="text-silver">comentado</span>, explicando o que cada tabela guarda:</p>
+        <pre class="codeblock" id="sql-block"></pre>
+        <button onclick="DbCode.copy()" class="btn px-3.5 py-2 rounded-lg border border-line hover:border-brand/60 text-brand text-xs">Copiar código SQL</button>
+        <details class="text-xs text-silver2 pt-2 border-t border-line">
+          <summary class="cursor-pointer text-silver hover:text-brand">Como funciona / perguntas frequentes</summary>
+          <ul class="list-disc pl-5 mt-2 space-y-1.5">
+            <li>Cada módulo (Lista de Materiais, Orçamentos, Clientes, Chamados, etc.) tem sua própria tabela, prefixada com <span class="font-mono text-silver">techprime_</span> — por exemplo <span class="font-mono text-silver">techprime_orcamentos</span>, <span class="font-mono text-silver">techprime_chamados</span>. Em cada uma, o sistema grava uma única linha com todo o conteúdo daquele módulo em formato JSON (coluna <span class="font-mono text-silver">dados</span>).</li>
+            <li>A política de segurança do exemplo (<span class="font-mono text-silver">using (true)</span>) libera acesso total com a chave anônima — ótimo para uso interno da equipe. Para produção com múltiplos clientes acessando, restrinja essa política e use autenticação (Supabase Auth).</li>
+            <li>O módulo <a href="lista-de-materiais-techprime.html" class="text-cyan hover:underline">Lista de Materiais</a> também tem uma opção própria e avançada de sincronização nas suas Configurações internas, usando uma tabela separada chamada <span class="font-mono text-silver">listas_materiais</span> (sem o prefixo), com colunas específicas por lista. Ela é independente desta aqui — não há conflito de nomes, e você pode usar uma, outra, ou nenhuma.</li>
+            <li>"Testar conexão" verifica se todas as 11 tabelas existem e reporta quais estão faltando. "Enviar tudo" grava o conteúdo atual deste navegador em cada tabela; "Baixar tudo" faz o caminho inverso.</li>
+            <li>RedeServer: se seu servidor expõe uma API REST compatível com PostgREST, use a URL base dele no lugar da URL do Supabase — o restante funciona da mesma forma.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- ======================= SISTEMA ======================= -->
+    <section data-tab="sistema" class="space-y-4">
+      <div>
+        <h2 class="font-display text-2xl font-bold text-txt">Sistema</h2>
+        <p class="text-sm text-silver2">Visão geral dos módulos e opções avançadas</p>
+      </div>
+
+      <div class="brk border border-line bg-panel/70 rounded-xl overflow-hidden">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-panel2 text-left text-silver2 text-xs font-display tracking-wide">
+              <th class="px-4 py-3">Módulo</th>
+              <th class="px-4 py-3">Arquivo</th>
+              <th class="px-4 py-3 w-24 text-center">Status</th>
+            </tr>
+          </thead>
+          <tbody id="modules-body"></tbody>
+        </table>
+      </div>
+
+      <div class="brk border border-danger/30 bg-danger/5 rounded-xl p-4 sm:p-6 space-y-3">
+        <p class="font-display text-sm font-bold text-danger">Zona de risco</p>
+        <p class="text-xs text-silver2">Apaga permanentemente todos os dados salvos neste navegador (todos os módulos). A configuração de conexão com o banco de dados não é apagada. Esta ação não pode ser desfeita — faça um backup antes.</p>
+        <button onclick="DangerZone.confirmWipe()" class="btn px-4 py-2 rounded-lg border border-danger/60 text-danger hover:bg-danger/10 text-sm font-bold">Limpar todos os dados locais</button>
+      </div>
+
+      <p class="text-center text-[11px] text-silver2 font-mono pt-2">TechPrime Sistema &middot; v1.0</p>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-line py-4">
+    <p class="text-center text-[11px] text-silver2 font-mono">TechPrime Soluções &middot; Engenharia, Projetos & Instalações Elétricas &middot; Gravatá, Saquarema - RJ</p>
+  </footer>
+</div>
+
+<input type="file" id="file-restore" accept="application/json" class="hidden">
+
+<!-- confirm modal -->
+<div id="confirm-modal" data-modal class="fixed inset-0 z-50 modal-backdrop items-center justify-center p-4">
+  <div class="brk bg-panel border border-line rounded-xl p-5 w-full max-w-sm space-y-4">
+    <h3 class="font-display text-lg font-bold text-txt" id="confirm-title">Confirmar</h3>
+    <p class="text-sm text-silver2" id="confirm-msg"></p>
+    <div class="flex gap-2 justify-end">
+      <button onclick="Modal.hide('confirm-modal')" class="btn px-4 py-2 rounded-lg border border-line text-silver2 text-sm">Cancelar</button>
+      <button id="confirm-ok" class="btn px-4 py-2 rounded-lg bg-danger hover:brightness-110 text-white text-sm font-bold">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<!-- toast -->
+<div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-lg bg-panel border border-brand/40 text-sm text-silver shadow-xl font-mono max-w-[92vw] text-center"></div>
+
+<script>
+/* ============================================================
+   TechPrime Soluções — Configurações
+   Empresa, Backup completo, Conexão com banco de dados, Sistema
+   ============================================================ */
+
+const LS_EMPRESA = 'techprime_empresa_v1';
+const LS_DB_CFG  = 'techprime_db_config_v1'; // dedicated to the unified single-table sync (separate from Lista de Materiais' own advanced sync)
+
+// Every local module this system knows about, mapped to its localStorage key.
+// type 'array' = list of records; type 'object' = single JSON blob.
+const MODULES = [
+  { modulo:'empresa',               key:LS_EMPRESA,                                label:'Dados da Empresa',            file:'configuracoes.html / cadastro.html', type:'object', table:'techprime_empresa',               desc:'Nome, CNPJ, contato, site e redes sociais da empresa.' },
+  { modulo:'listas_materiais',      key:'techprime_listas_v1',                     label:'Lista de Materiais',          file:'lista-de-materiais-techprime.html',  type:'array',  table:'techprime_listas_materiais',      desc:'Listas de materiais elétricos, de informática e automação.' },
+  { modulo:'orcamentos',            key:'techprime_orcamentos_v1',                 label:'Orçamentos',                  file:'gerar-orcamento.html',               type:'array',  table:'techprime_orcamentos',            desc:'Propostas comerciais geradas a partir de materiais e serviços.' },
+  { modulo:'clientes',              key:'techprime_clientes_v1',                   label:'Clientes',                    file:'cadastro.html',                      type:'array',  table:'techprime_clientes',              desc:'Cadastro de clientes pessoa física e jurídica.' },
+  { modulo:'equipe',                key:'techprime_equipe_v1',                     label:'Equipe Técnica',              file:'cadastro.html',                      type:'array',  table:'techprime_equipe',                desc:'Colaboradores com login e senha de acesso ao sistema.' },
+  { modulo:'cadastros_gerais',      key:'techprime_cadgerais_v1',                  label:'Cadastros Gerais',            file:'cadastro.html',                      type:'object', table:'techprime_cadastros_gerais',      desc:'Unidades de medida, categorias de serviço e formas de pagamento.' },
+  { modulo:'anotacoes',             key:'techprime_anotacoes_v1',                  label:'Anotações',                   file:'anotacoes.html',                     type:'object', table:'techprime_anotacoes',             desc:'Quadro kanban de anotações (colunas e notas).' },
+  { modulo:'projetos',              key:'techprime_projetos_v1',                   label:'Projetos',                    file:'projetos.html',                      type:'array',  table:'techprime_projetos',              desc:'Obras em andamento, prazos, etapas e progresso.' },
+  { modulo:'chamados',              key:'techprime_chamados_v1',                   label:'Chamados',                    file:'chamados.html',                      type:'array',  table:'techprime_chamados',              desc:'Chamados técnicos, manutenções e ordens de serviço.' },
+  { modulo:'fornecedores',          key:'techprime_fornecedores_v1',               label:'Fornecedores',                file:'fornecedor.html',                    type:'array',  table:'techprime_fornecedores',          desc:'Fabricantes, distribuidores e histórico de compras.' },
+  { modulo:'financeiro_lancamentos',key:'techprime_financeiro_lancamentos_v1',     label:'Financeiro (lançamentos)',    file:'financeiro.html',                    type:'array',  table:'techprime_financeiro_lancamentos',desc:'Lançamentos manuais de receita e despesa do módulo Financeiro.' }
+];
+
+function esc(s){
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function toast(msg, tone='ok'){
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.style.borderColor = tone === 'error' ? 'rgba(255,92,108,.5)' : 'rgba(34,224,122,.4)';
+  el.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(()=> el.classList.remove('show'), 2600);
+}
+const Modal = {
+  show(id){ document.getElementById(id).classList.add('active'); },
+  hide(id){ document.getElementById(id).classList.remove('active'); },
+  confirm(title, msg, okLabel, onOk){
+    document.getElementById('confirm-title').textContent = title;
+    document.getElementById('confirm-msg').textContent = msg;
+    const btn = document.getElementById('confirm-ok');
+    btn.textContent = okLabel || 'Confirmar';
+    const clone = btn.cloneNode(true);
+    btn.parentNode.replaceChild(clone, btn);
+    clone.addEventListener('click', ()=>{ Modal.hide('confirm-modal'); onOk(); });
+    Modal.show('confirm-modal');
+  }
+};
+
+/* ---------------- Tabs ---------------- */
+const Tabs = {
+  go(name){
+    document.querySelectorAll('[data-tab]').forEach(v => v.classList.remove('active'));
+    document.querySelector(`[data-tab="${name}"]`).classList.add('active');
+    document.querySelectorAll('[data-tabbtn]').forEach(b=>{
+      const active = b.dataset.tabbtn === name;
+      b.classList.toggle('bg-brand', active);
+      b.classList.toggle('text-ink', active);
+      b.classList.toggle('border-brand', active);
+      b.classList.toggle('text-silver2', !active);
+    });
+    if(name === 'empresa') Empresa.load();
+    if(name === 'backup') Backup.renderSummary();
+    if(name === 'banco') { Cloud.loadConfigToForm(); DbCode.render(); }
+    if(name === 'sistema') Sistema.render();
+  }
+};
+
+/* ---------------- Empresa ---------------- */
+const Empresa = {
+  load(){
+    let e = {};
+    try{ e = JSON.parse(localStorage.getItem(LS_EMPRESA)) || {}; }catch(err){ e = {}; }
+    document.getElementById('emp-nome').value = e.nome || 'TechPrime Soluções';
+    document.getElementById('emp-razao').value = e.razao || '';
+    document.getElementById('emp-doc').value = e.documento || '';
+    document.getElementById('emp-tel').value = e.telefone || '';
+    document.getElementById('emp-email').value = e.email || '';
+    document.getElementById('emp-endereco').value = e.endereco || 'Gravatá, Saquarema - RJ';
+    document.getElementById('emp-site').value = e.site || '';
+    document.getElementById('emp-instagram').value = e.instagram || '';
+    document.getElementById('emp-facebook').value = e.facebook || '';
+    document.getElementById('emp-whatsapp').value = e.whatsapp || '';
+    document.getElementById('emp-linkedin').value = e.linkedin || '';
+  },
+  save(){
+    let existing = {};
+    try{ existing = JSON.parse(localStorage.getItem(LS_EMPRESA)) || {}; }catch(err){ existing = {}; }
+    const e = {
+      ...existing,
+      nome: document.getElementById('emp-nome').value.trim(),
+      razao: document.getElementById('emp-razao').value.trim(),
+      documento: document.getElementById('emp-doc').value.trim(),
+      telefone: document.getElementById('emp-tel').value.trim(),
+      email: document.getElementById('emp-email').value.trim(),
+      endereco: document.getElementById('emp-endereco').value.trim(),
+      site: document.getElementById('emp-site').value.trim(),
+      instagram: document.getElementById('emp-instagram').value.trim(),
+      facebook: document.getElementById('emp-facebook').value.trim(),
+      whatsapp: document.getElementById('emp-whatsapp').value.trim(),
+      linkedin: document.getElementById('emp-linkedin').value.trim()
+    };
+    localStorage.setItem(LS_EMPRESA, JSON.stringify(e));
+    toast('Dados da empresa salvos ✓');
+  }
+};
+
+/* ---------------- Backup (local JSON, all modules) ---------------- */
+function readModule(m){
+  try{
+    const raw = localStorage.getItem(m.key);
+    if(!raw) return null;
+    return JSON.parse(raw);
+  }catch(e){ return null; }
+}
+function moduleCount(m, data){
+  if(data == null) return 0;
+  if(m.type === 'array') return Array.isArray(data) ? data.length : 0;
+  if(m.modulo === 'anotacoes') return (data.notas||[]).length;
+  if(m.modulo === 'cadastros_gerais'){
+    return Object.values(data).reduce((s,arr)=> s + (Array.isArray(arr)?arr.length:0), 0);
+  }
+  return 1;
+}
+
+const Backup = {
+  renderSummary(){
+    const body = document.getElementById('backup-summary-body');
+    body.innerHTML = MODULES.map(m => {
+      const data = readModule(m);
+      const count = moduleCount(m, data);
+      const size = data ? new Blob([JSON.stringify(data)]).size : 0;
+      const sizeFmt = size > 1024 ? (size/1024).toFixed(1)+' KB' : size+' B';
+      return `
+      <tr class="border-t border-line">
+        <td class="px-4 py-2.5 text-silver">${esc(m.label)}</td>
+        <td class="px-4 py-2.5 text-right font-mono text-silver2">${count}</td>
+        <td class="px-4 py-2.5 text-right font-mono text-silver2">${data ? sizeFmt : '—'}</td>
+      </tr>`;
+    }).join('');
+  },
+  exportAll(){
+    const bundle = { exportedAt: new Date().toISOString(), sistema: 'TechPrime Soluções', modules: {} };
+    let any = false;
+    MODULES.forEach(m => {
+      const data = readModule(m);
+      if(data != null){ bundle.modules[m.modulo] = data; any = true; }
+    });
+    if(!any){ toast('Não há dados salvos para exportar ainda', 'error'); return; }
+    const blob = new Blob([JSON.stringify(bundle, null, 2)], {type:'application/json'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `techprime_backup_completo_${new Date().toISOString().slice(0,10)}.json`;
+    a.click();
+    toast('Backup completo baixado ✓');
+  },
+  async handleRestore(file){
+    try{
+      const text = await file.text();
+      const bundle = JSON.parse(text);
+      if(!bundle.modules){ toast('Arquivo de backup inválido', 'error'); return; }
+      Modal.confirm(
+        'Restaurar backup',
+        `Este arquivo contém dados de ${Object.keys(bundle.modules).length} módulo(s). Os dados atuais deste navegador serão SUBSTITUÍDOS pelos dados do backup. Deseja continuar?`,
+        'Restaurar',
+        ()=>{
+          Object.entries(bundle.modules).forEach(([modulo, data]) => {
+            const m = MODULES.find(x=>x.modulo===modulo);
+            if(m) localStorage.setItem(m.key, JSON.stringify(data));
+          });
+          toast('Backup restaurado ✓');
+          Backup.renderSummary();
+        }
+      );
+    }catch(err){
+      console.error(err);
+      toast('Não foi possível ler o arquivo de backup', 'error');
+    }
+  }
+};
+document.getElementById('file-restore').addEventListener('change', e=>{
+  if(e.target.files[0]) Backup.handleRestore(e.target.files[0]);
+  e.target.value = '';
+});
+
+/* ---------------- Cloud (unified single-table sync) ---------------- */
+const Cloud = {
+  getConfig(){
+    try{ return JSON.parse(localStorage.getItem(LS_DB_CFG)); }catch(e){ return null; }
+  },
+  loadConfigToForm(){
+    const c = Cloud.getConfig();
+    document.getElementById('db-url').value = c?.url || '';
+    document.getElementById('db-key').value = c?.key || '';
+  },
+  saveConfig(){
+    const cfg = {
+      url: document.getElementById('db-url').value.trim().replace(/\/$/,''),
+      key: document.getElementById('db-key').value.trim()
+    };
+    if(!cfg.url || !cfg.key){ toast('Informe URL e chave de API', 'error'); return; }
+    localStorage.setItem(LS_DB_CFG, JSON.stringify(cfg));
+    toast('Configuração salva ✓');
+  },
+  disconnect(){
+    localStorage.removeItem(LS_DB_CFG);
+    Cloud.loadConfigToForm();
+    toast('Conexão removida');
+  },
+  headers(cfg){
+    return {
+      'Content-Type': 'application/json',
+      'apikey': cfg.key,
+      'Authorization': `Bearer ${cfg.key}`,
+      'Prefer': 'resolution=merge-duplicates,return=minimal'
+    };
+  },
+  async testConnection(){
+    const cfg = Cloud.getConfig();
+    if(!cfg){ toast('Salve a configuração primeiro', 'error'); return; }
+    toast('Testando conexão...');
+    let ok = 0, missing = [];
+    for(const m of MODULES){
+      try{
+        const res = await fetch(`${cfg.url}/rest/v1/${m.table}?select=id&limit=1`, { headers: Cloud.headers(cfg) });
+        if(res.ok) ok++; else missing.push(m.table);
+      }catch(err){ missing.push(m.table); }
+    }
+    if(ok === MODULES.length){
+      toast(`Conexão OK — ${ok}/${MODULES.length} tabelas encontradas ✓`);
+    } else if(ok > 0){
+      toast(`Conexão OK, mas ${missing.length} tabela(s) não encontrada(s). Rode o script SQL. Faltando: ${missing.slice(0,3).join(', ')}${missing.length>3?'...':''}`, 'error');
+    } else {
+      toast('Falha na conexão — verifique URL, chave e se o script SQL foi executado', 'error');
+    }
+  },
+  async pushAll(){
+    const cfg = Cloud.getConfig();
+    if(!cfg){ toast('Configure a conexão primeiro', 'error'); return; }
+    const toSend = MODULES.map(m => ({ m, data: readModule(m) })).filter(x => x.data != null);
+    if(toSend.length === 0){ toast('Não há dados locais para enviar', 'error'); return; }
+    toast('Enviando para a nuvem...');
+    let okCount = 0, failCount = 0;
+    for(const { m, data } of toSend){
+      try{
+        const res = await fetch(`${cfg.url}/rest/v1/${m.table}`, {
+          method:'POST', headers: Cloud.headers(cfg),
+          body: JSON.stringify([{ id:'unico', dados: data, atualizado_em: new Date().toISOString() }])
+        });
+        if(res.ok) okCount++; else failCount++;
+      }catch(err){ failCount++; }
+    }
+    if(failCount === 0) toast(`${okCount} módulo(s) enviados para a nuvem ✓`);
+    else toast(`${okCount} enviados, ${failCount} falharam — confira se todas as tabelas foram criadas`, 'error');
+  },
+  async pullAll(){
+    const cfg = Cloud.getConfig();
+    if(!cfg){ toast('Configure a conexão primeiro', 'error'); return; }
+    Modal.confirm(
+      'Baixar tudo da nuvem',
+      'Isso vai SOBRESCREVER os dados deste navegador com os dados salvos na nuvem. Deseja continuar?',
+      'Baixar e sobrescrever',
+      async ()=>{
+        toast('Baixando da nuvem...');
+        let okCount = 0, emptyCount = 0, failCount = 0;
+        for(const m of MODULES){
+          try{
+            const res = await fetch(`${cfg.url}/rest/v1/${m.table}?select=dados&id=eq.unico`, { headers: Cloud.headers(cfg) });
+            if(!res.ok){ failCount++; continue; }
+            const rows = await res.json();
+            if(rows.length === 0){ emptyCount++; continue; }
+            localStorage.setItem(m.key, JSON.stringify(rows[0].dados));
+            okCount++;
+          }catch(err){ failCount++; }
+        }
+        toast(`${okCount} módulo(s) restaurados da nuvem ✓${failCount?` (${failCount} com erro)`:''}`);
+        Backup.renderSummary();
+      }
+    );
+  }
+};
+
+/* ---------------- SQL schema display (one commented table per module) ---------------- */
+const DbCode = {
+  build(){
+    const header = `-- ============================================================
+-- TECHPRIME SOLUÇÕES — SCRIPT DE CRIAÇÃO DO BANCO DE DADOS
+-- Compatível com PostgreSQL (Supabase ou servidor próprio na RedeServer)
+--
+-- Cada módulo do sistema tem sua própria tabela, prefixada com
+-- "techprime_" para não conflitar com nenhuma outra tabela que você
+-- já tenha no banco (inclusive a tabela avançada e opcional que o
+-- módulo "Lista de Materiais" pode usar sozinho, chamada "listas_materiais").
+--
+-- Estrutura usada em TODAS as tabelas abaixo:
+--   id             -> identificador fixo da linha ("unico"), pois cada
+--                     módulo grava todos os seus registros de uma vez,
+--                     como um único bloco de dados (JSON)
+--   dados          -> conteúdo completo do módulo, em formato JSONB
+--   atualizado_em  -> data/hora do último envio feito pelo sistema
+-- ============================================================
+`;
+
+    const tables = MODULES.map(m => `
+-- ------------------------------------------------------------
+-- Tabela: ${m.table}
+-- Módulo: ${m.label} (${m.file})
+-- Guarda: ${m.desc}
+-- ------------------------------------------------------------
+create table if not exists ${m.table} (
+  id text primary key default 'unico',
+  dados jsonb not null,
+  atualizado_em timestamptz default now()
+);
+
+comment on table ${m.table} is '${m.desc.replace(/'/g,"''")}';
+comment on column ${m.table}.dados is 'Conteúdo completo do módulo ${m.label}, em JSON.';
+
+alter table ${m.table} enable row level security;
+
+-- Libera leitura/escrita para quem tiver a chave anônima (uso interno da equipe).
+-- Para produção com múltiplos clientes/públicos, troque "using (true)" por
+-- uma regra real de autenticação (ex.: Supabase Auth + auth.uid()).
+create policy "acesso interno - ${m.table}"
+  on ${m.table} for all
+  using (true)
+  with check (true);
+`).join('\n');
+
+    return header + tables;
+  },
+  render(){
+    document.getElementById('sql-block').textContent = DbCode.build();
+  },
+  copy(){
+    navigator.clipboard.writeText(DbCode.build()).then(()=> toast('Código SQL copiado ✓')).catch(()=> toast('Não foi possível copiar', 'error'));
+  }
+};
+
+/* ---------------- Sistema ---------------- */
+const Sistema = {
+  render(){
+    const body = document.getElementById('modules-body');
+    body.innerHTML = MODULES.map(m => {
+      const data = readModule(m);
+      const has = data != null && moduleCount(m,data) > 0;
+      return `
+      <tr class="border-t border-line">
+        <td class="px-4 py-2.5 text-silver">${esc(m.label)}</td>
+        <td class="px-4 py-2.5 text-silver2 font-mono text-xs">${esc(m.file)}</td>
+        <td class="px-4 py-2.5 text-center">
+          <span class="text-[10px] font-mono px-2 py-1 rounded-full border ${has?'border-brand/40 text-brand':'border-line text-silver2'}">${has?'COM DADOS':'VAZIO'}</span>
+        </td>
+      </tr>`;
+    }).join('');
+  }
+};
+
+const DangerZone = {
+  confirmWipe(){
+    Modal.confirm(
+      'Limpar todos os dados locais',
+      'Isso vai apagar PERMANENTEMENTE todos os dados de todos os módulos salvos neste navegador. Esta ação não pode ser desfeita. Recomendamos baixar um backup antes. Deseja continuar?',
+      'Apagar tudo',
+      ()=>{
+        MODULES.forEach(m => localStorage.removeItem(m.key));
+        toast('Todos os dados locais foram apagados');
+        Backup.renderSummary();
+        Sistema.render();
+      }
+    );
+  }
+};
+
+/* ---------------- Init ---------------- */
+Tabs.go('empresa');
+</script>
+
+</body>
+</html>
