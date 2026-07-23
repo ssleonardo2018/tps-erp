@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPS-ERP - Sistema de Gestão</title>
+    <style>
+        /* Reset e Fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0c10;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Container Principal Responsivo */
+        .container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(0, 255, 102, 0.1);
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Logotipo */
+        .logo-box {
+            margin-bottom: 30px;
+        }
+
+        .logo-box img {
+            max-width: 100%;
+            height: auto;
+            max-height: 150px;
+            object-fit: contain;
+        }
+
+        /* Textos */
+        .title-group {
+            margin-bottom: 40px;
+        }
+
+        .title-group h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #ffffff 40%, #a3a3a3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .title-group p {
+            font-size: 1rem;
+            color: #00ff66;
+            letter-spacing: 1px;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+
+        /* Botão Futurista "Cyber-Circuit" */
+        .btn-container {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            max-width: 280px;
+        }
+
+        .custom-btn {
+            display: block;
+            width: 100%;
+            padding: 16px 32px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #0b0c10;
+            text-decoration: none;
+            background: linear-gradient(135deg, #00ff66 0%, #00cc52 100%);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            position: relative;
+            z-index: 2;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.4);
+        }
+
+        /* Efeito de Brilho de Circuito ao Passar o Mouse */
+        .btn-container::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
+            background: linear-gradient(90deg, #00ff66, transparent, #00ff66);
+            border-radius: 6px;
+            z-index: 1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+        }
+
+        .custom-btn:hover {
+            transform: translateY(-3px) scale(1.02);
+            color: #ffffff;
+            background: #0b0c10;
+            box-shadow: inset 0 0 15px rgba(0, 255, 102, 0.6), 0 0 30px rgba(0, 255, 102, 0.6);
+            border: 1px solid #00ff66;
+        }
+
+        .btn-container:hover::before {
+            opacity: 1;
+        }
+
+        /* Adaptabilidade para Telas Menores (Smartphones) */
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 15px;
+                border: none;
+                background: transparent;
+                box-shadow: none;
+            }
+
+            .title-group h1 {
+                font-size: 1.8rem;
+            }
+
+            .title-group p {
+                font-size: 0.9rem;
+            }
+
+            .logo-box img {
+                max-height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Substitua 'logo.png' pelo caminho real do arquivo da sua logo -->
+        <div class="logo-box">
+            <img src="logo.png" alt="TechPrime Soluções">
+        </div>
+
+        <div class="title-group">
+            <h1>TPS-ERP</h1>
+            <p>SISTEMA DE GESTÃO</p>
+        </div>
+
+        <div class="btn-container">
+            <a href="login.html" class="custom-btn">Entrar</a>
+        </div>
+    </div>
+
+</body>
+</html>
